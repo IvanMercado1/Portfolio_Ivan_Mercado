@@ -62,9 +62,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const contactForm = document.getElementById('contactoForm');
     if (contactForm) {
         contactForm.addEventListener('submit', function(e) {
-            e.preventDefault(); // Previene el envío por defecto del formulario
-            alert('¡Gracias por tu mensaje! Me pondré en contacto contigo pronto.');
-            contactForm.reset(); // Limpia los campos del formulario
+            //e.preventDefault(); // Previene el envío por defecto del formulario
+            //alert('¡Gracias por tu mensaje! Me pondré en contacto contigo pronto.');
+            //contactForm.reset(); // Limpia los campos del formulario
         }); 
     }
 
