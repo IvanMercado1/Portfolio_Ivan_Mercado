@@ -1,14 +1,50 @@
 /* Variables CSS */
 :root {
+    /* Colores base (tema claro por defecto) */
+    --background-color: #f8fafc;
+    --text-color: #1e293b; 
     --primary-color: #31b9be;
     --secondary-color: #379e7c;
-    --dark-color: #1e293b;
-    --light-color: #f8fafc;
     --gray-text: #6b7280;
     --border-color: #e5e7eb;
+    --navbar-bg: rgba(255, 255, 255, 0.8);
+    --navbar-border: #e5e7eb;
+    --card-bg: #ffffff; 
+    --form-bg: #ffffff; 
+    --input-border: #e5e7eb;
+    --input-text: #1e293b;
+    --footer-bg: #1e293b;
+    --footer-text: #6b7280;
+    --footer-title: #f8fafc;
+    --social-icon-bg: #1e293b;
+    --social-icon-color: #f8fafc;
     --shadow-light: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
     --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
     --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Tema oscuro */
+body.dark-theme {
+    --background-color: #1a202c; 
+    --text-color: #e2e8f0; 
+    --primary-color: #0d9488; 
+    --secondary-color: #14b8a6; 
+    --gray-text: #a0aec0; 
+    --border-color: #2d3748; 
+    --navbar-bg: rgba(26, 32, 44, 0.9); 
+    --navbar-border: #2d3748;
+    --card-bg: #2d3748; 
+    --form-bg: #2d3748; 
+    --input-border: #4a5568;
+    --input-text: #e2e8f0;
+    --footer-bg: #121212; 
+    --footer-text: #a0aec0;
+    --footer-title: #e2e8f0;
+    --social-icon-bg: #4a5568;
+    --social-icon-color: #e2e8f0;
+    --shadow-light: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
+    --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.25);
+    --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.3);
 }
 
 /* Estilos base */
@@ -20,9 +56,9 @@
 }
 
 body {
-    font-family: 'Arial', sans-serif; 
-    background-color: var(--light-color);
-    color: var(--dark-color);
+    font-family: 'Open Sans', Arial, sans-serif;
+    background-color: var(--background-color); 
+    color: var(--text-color); 
     line-height: 1.6;
     overflow-x: hidden;
 }
@@ -38,6 +74,7 @@ a {
     font-weight: 700; 
     text-align: center;
     margin-bottom: 1rem; 
+    color: var(--text-color);
 }
 
 .titulo-seccion span {
@@ -67,16 +104,16 @@ a {
 
 .btn-primary {
     background-color: var(--primary-color);
-    color: var(--light-color);
+    color: var(--social-icon-color);
 }
 
 .btn-primary:hover {
-    background-color: #2563eb; 
+    background-color: var(--secondary-color); 
 }
 
 .btn-secondary {
-    border: 2px solid var(--light-color);
-    color: var(--light-color);
+    border: 2px solid var(--social-icon-color);
+    color: var(--social-icon-color);
     background-color: transparent;
 }
 
@@ -92,14 +129,14 @@ a {
 }
 
 .btn-download:hover {
-    color: #2563eb;
+    color: var(--secondary-color);
 }
 
 /* Navbar */
 .navbar {
     position: fixed;
     width: 100%;
-    background-color: rgba(255, 255, 255, 0.8);
+    background-color: var(--navbar-bg);
     backdrop-filter: blur(8px);
     box-shadow: var(--shadow-light);
     z-index: 50;
@@ -146,7 +183,7 @@ a {
     background: none;
     border: none;
     font-size: 2rem; 
-    color: var(--dark-color);
+    color: var(--text-color);
     cursor: pointer;
 }
 /* Estilos para el menú móvil cuando está activo */
@@ -157,10 +194,10 @@ a {
     top: 100%; 
     left: 0;
     width: 100%;
-    background-color: rgba(255, 255, 255, 0.95); 
+    background-color: var(--navbar-bg);
     box-shadow: var(--shadow-md);
     padding: 1rem 0;
-    border-top: 1px solid var(--border-color);
+    border-top: 1px solid var(--navbar-border);
     z-index: 40; 
 }
 
@@ -168,7 +205,7 @@ a {
     padding: 0.75rem 1.5rem; 
     text-align: center;
     width: 100%;
-    color: var(--dark-color); 
+    color: var(--text-color); 
 }
 
 .navbar-links.active .nav-link:hover {
@@ -186,14 +223,28 @@ a {
     }
 }
 
+/* Botón alternar tema */
+.theme-toggle-btn {
+  background: none;
+  border: none;
+  color: var(--text-color);
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin-left: 1rem;
+  transition: color 0.3s ease;
+}
+.theme-toggle-btn:hover {
+  color: var(--primary-color);
+}
+
 /* Sección de inicio */
 .inicio-section {
     min-height: 100vh;
     display: flex;
     align-items: center;
-    padding-top: 5rem; /* 80px */
+    padding-top: 5rem; 
     background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
-    color: var(--light-color);
+    color: var(--social-icon-color);
 }
 
 .inicio-contenido {
@@ -294,12 +345,12 @@ a {
 }
 
 .social-icon {
-    color: var(--light-color);
+    color: var(--social-icon-color);
     font-size: 1.25rem; 
 }
 
 .social-icon:hover {
-    color: rgba(255, 255, 255, 0.8);
+    color: var(--gray-text);
 }
 
 .inicio-image-contenedor {
@@ -340,7 +391,7 @@ a {
 /*Sección sobremi */
 .sobremi-section {
     padding: 5rem 0; 
-    background-color: var(--light-color);
+    background-color: var(--background-color);
 }
 
 .sobremi-contenido {
@@ -375,6 +426,7 @@ a {
     font-size: 1.5rem; 
     font-weight: 600; 
     margin-bottom: 1rem;
+    color: var(--text-color);
 }
 
 .sobremi-texto p {
@@ -389,7 +441,7 @@ a {
 /* Sección de proyectos*/
 .proyectos-section {
     padding: 5rem 0;
-    background-color: var(--light-color);
+    background-color: var(--background-color);
 }
 
 .proyectos-cuadricula {
@@ -402,7 +454,7 @@ a {
 }
 
 .proyecto-tarjeta {
-    background-color: var(--light-color);
+    background-color: var(--card-bg);
     border-radius: 0.75rem;
     overflow: hidden;
     box-shadow: var(--shadow-light);
@@ -440,6 +492,7 @@ a {
 .proyecto-titulo {
     font-size: 1.25rem;
     font-weight: 700;
+    color: var(--text-color);
 }
 
 .proyecto-links {
@@ -500,7 +553,7 @@ a {
 /* Sección Contacto */
 .contacto-section {
     padding: 5rem 0;
-    background-color: var(--light-color);
+    background-color: var(--background-color);
 }
 
 .contacto-contenido {
@@ -522,6 +575,7 @@ a {
     font-size: 1.5rem;
     font-weight: 600;
     margin-bottom: 1.5rem;
+    color: var(--text-color);
 }
 
 .contacto-info p {
@@ -546,6 +600,7 @@ a {
 
 .info-item h4 {
     font-weight: 500;
+    color: var(--text-color);
 }
 
 .info-item a, .info-item p {
@@ -563,19 +618,19 @@ a {
 }
 
 .social-icon-contacto {
-    background-color: var(--dark-color);
-    color: var(--light-color);
+    background-color: var(--social-icon-bg); 
+    color: var(--social-icon-color); 
     padding: 0.75rem;
     border-radius: 9999px;
     font-size: 1.25rem;
 }
 
 .social-icon-contacto:hover {
-    background-color: #374151; 
+    background-color: var(--primary-color); 
 }
 
 .contacto-form-contenedor {
-    background-color: var(--light-color);
+    background-color: var(--form-bg);
     padding: 2rem;
     border-radius: 0.75rem;
     box-shadow: var(--shadow-light);
@@ -585,6 +640,7 @@ a {
     font-size: 1.25rem;
     font-weight: 600;
     margin-bottom: 1.5rem;
+    color: var(--text-color);
 }
 
 .contacto-form div {
@@ -603,10 +659,11 @@ a {
 .contacto-form textarea {
     width: 100%;
     padding: 0.75rem 1rem;
-    border: 1px solid var(--border-color);
+    border: 1px solid var(--input-border);
     border-radius: 0.5rem;
     font-size: 1rem;
-    color: var(--dark-color);
+    color: var(--input-text);
+    background-color: var(--background-color);
 }
 
 .contacto-form input:focus,
@@ -620,17 +677,27 @@ a {
     resize: vertical;
 }
 
+/* Estilos para mensajes de error del formulario */
+.error-message {
+    color: #ef4444; 
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+    display: block;
+}
+
+
 /* Sección Referencias */
 .seccion-referencias { 
     padding: 5rem 0;
-    background-color: var(--color-claro);
+    background-color: var(--background-color);
 }
-.contenido-referencias { /* Contenedor de los testimonios */
+/* Contenedor de los testimonios */
+.contenido-referencias { 
     max-width: 72rem;
     margin: 0 auto;
     padding: 0 1.5rem;
     display: grid;
-    grid-template-columns: 1fr; /* Una columna en móviles */
+    grid-template-columns: 1fr; 
     gap: 2rem;
 }
 @media (min-width: 768px) { 
@@ -638,65 +705,98 @@ a {
         grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); 
     }
 }
-.tarjeta-referencia { /* Estilo de cada tarjeta de referencia/testimonio */
-    background-color: var(--color-claro);
+/* Estilo de cada tarjeta de referencia/testimonio */
+.tarjeta-referencia { 
+    background-color: var(--card-bg);
     padding: 2rem;
     border-radius: 0.75rem;
-    box-shadow: var(--sombra-ligera);
-    border: 1px solid var(--color-borde);
+    box-shadow: var(--shadow-light);
+    border: 1px solid var(--border-color);
     display: flex;
     flex-direction: column;
     justify-content: space-between; 
 }
-.cita-referencia { /* Estilo de la cita del testimonio */
+/* Estilo de la cita del testimonio */
+.cita-referencia { 
     font-size: 1.125rem; 
-    color: var(--color-oscuro);
+    color: var(--text-color);
     margin-bottom: 1.5rem;
     font-style: italic; 
 }
-.cita-referencia p::before { /* Comillas de apertura */
+/* Comillas de apertura */
+.cita-referencia p::before { 
     content: "“";
     font-size: 2rem;
-    color: var(--color-primario);
+    color: var(--primary-color);
     line-height: 0;
     vertical-align: -0.5em;
     margin-right: 0.25rem;
 }
-.cita-referencia p::after { /* Comillas de cierre */
+/* Comillas de cierre */
+.cita-referencia p::after { 
     content: "”";
     font-size: 2rem;
-    color: var(--color-primario);
+    color: var(--primary-color);
     line-height: 0;
     vertical-align: -0.5em;
     margin-left: 0.25rem;
 }
-.autor-referencia { /* Contenedor del autor del testimonio */
+/* Contenedor del autor del testimonio */
+.autor-referencia { 
     display: flex;
     align-items: center;
     gap: 1rem;
     margin-top: auto; 
 }
-.imagen-autor { /* Imagen del autor del testimonio */
+/* Imagen del autor del testimonio */
+.imagen-autor { 
     width: 3.5rem; 
     height: 3.5rem; 
     border-radius: 50%; 
     object-fit: cover;
-    border: 2px solid var(--color-primario);
+    border: 2px solid var(--primary-color);
 }
-.nombre-autor { /* Nombre del autor */
+/* Nombre del autor */
+.nombre-autor {
     font-weight: 600;
-    color: var(--color-oscuro);
+    color: var(--text-color);
     font-style: normal; 
 }
-.cargo-autor { /* Cargo del autor */
+/* Cargo del autor */
+.cargo-autor { 
     font-size: 0.875rem; 
-    color: var(--texto-gris);
+    color: var(--gray-text);
 }
+
+/* Estilos para el botón de "Ver más" en testimonios */
+.btn-toggle-testimonio {
+    background-color: var(--primary-color);
+    color: var(--social-icon-color);
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    cursor: pointer;
+    margin-top: 1rem;
+    align-self: flex-start;
+}
+
+.btn-toggle-testimonio:hover {
+    background-color: var(--secondary-color);
+}
+
+/* Estilos para el contenido completo del testimonio */
+.testimonio-completo {
+    display: none;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    color: var(--text-color);
+}
+
 
 /* Footer */
 .footer {
-    background-color: var(--dark-color);
-    color: var(--gray-text);
+    background-color: var(--footer-bg);
+    color: var(--footer-text);
     padding: 3rem 0;
 }
 
@@ -720,7 +820,7 @@ a {
 }
 
 .footer-titulo {
-    color: var(--light-color);
+    color: var(--footer-title);
     font-size: 1.125rem;
     font-weight: 600;
     margin-bottom: 1rem;
@@ -736,12 +836,12 @@ a {
 }
 
 .footer-social-icon {
-    color: var(--gray-text);
+    color: var(--footer-text);
     font-size: 1.25rem;
 }
 
 .footer-social-icon:hover {
-    color: var(--light-color);
+    color: var(--footer-title);
 }
 
 .footer-links {
@@ -753,15 +853,66 @@ a {
     margin-bottom: 0.5rem;
 }
 
+.footer-links a {
+    color: var(--footer-text); 
+}
 .footer-links a:hover {
-    color: var(--light-color);
+    color: var(--footer-title); 
 }
 
 .footer-bottom {
-    border-top: 1px solid #374151;
+    border-top: 1px solid var(--border-color);
     margin-top: 2rem;
     padding-top: 2rem;
     text-align: center;
 }
 
+.footer-bottom p {
+    color: var(--footer-text); 
+}
 
+.fecha-actual {
+    font-size: 0.875rem;
+    color: var(--footer-text);
+    margin-left: auto;
+}
+
+/* Botón de volver arriba */
+
+.back-to-top {
+    position: fixed;
+    bottom: 1.5rem; 
+    right: 1.5rem; 
+    background-color: var(--primary-color);
+    color: var(--social-icon-color);
+    width: 5.5rem; 
+    height: 3.4rem; 
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem; 
+    box-shadow: var(--shadow-md);
+    cursor: pointer;
+    opacity: 0; 
+    visibility: hidden; 
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 100;
+    padding: 0.75rem 1.5rem; 
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+.back-to-top:hover {
+    background-color: var(--secondary-color); 
+}
+.back-to-top a {
+    color: var(--social-icon-color); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
