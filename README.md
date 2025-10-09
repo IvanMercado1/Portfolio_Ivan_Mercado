@@ -2,12 +2,12 @@
 
 <img width="1896" height="908" alt="Captura de pantalla 2025-10-08 210506" src="https://github.com/user-attachments/assets/13cf1973-4f04-445b-8b52-ffab6e07a84d" />
 
-##Descripción
+## Descripción
 Este es mi portfolio profesional en línea, diseñado para mostrar mis habilidades como estudiante de la Licenciatura en Ciencias de la Computación. El sitio destaca mi pasión por la programación, el desarrollo web y la creación de soluciones digitales innovadoras. Incluye secciones sobre mi perfil, proyectos clave, testimonios de referencias y un formulario de contacto para oportunidades de colaboración o freelance.
 
 El diseño es moderno, responsive y accesible, con soporte para modo oscuro/claro, animaciones suaves y navegación intuitiva. Es un sitio estático, ideal para hosting gratuito en plataformas como GitHub Pages o Netlify.
 
-##Características Principales
+## Características Principales
 - **Diseño Responsive**: Adaptable a dispositivos móviles, tablets y desktops usando CSS Grid y Flexbox.
 - **Modo Oscuro/Claro**: Toggle dinámico que respeta las preferencias del sistema (con persistencia en localStorage).
 - **Efectos Interactivos**:
@@ -26,7 +26,7 @@ El diseño es moderno, responsive y accesible, con soporte para modo oscuro/clar
   - **Footer**: Enlaces rápidos, redes sociales y fecha/año dinámicos.
 - **Accesibilidad**: Uso de semántica HTML5, alt en imágenes, labels en formulario y contraste de colores WCAG-compliant.
 
-##Tecnologías Utilizadas
+## Tecnologías Utilizadas
 - **Frontend**:
   - HTML5 (estructura semántica).
   - CSS3 (variables CSS, Grid/Flexbox, animaciones, temas).
@@ -39,7 +39,7 @@ El diseño es moderno, responsive y accesible, con soporte para modo oscuro/clar
   - GitHub (repositorios de proyectos enlazados).
 No se usan frameworks pesados para mantenerlo ligero y rápido (carga < 1s en conexiones estándar).
 
-##Instalación y Ejecución Local
+## Instalación y Ejecución Local
 
 1. **Clona o Descarga el Repositorio**:
   - Si está en GitHub: git clone https://github.com/IvanMercado1/portfolio-personal.git
@@ -47,6 +47,7 @@ No se usan frameworks pesados para mantenerlo ligero y rápido (carga < 1s en co
 
 2. **Estructura de Archivos**:
 
+```
 portfolio-personal/
 ├── index.html          # Página principal
 ├── styles.css          # Estilos y temas
@@ -61,6 +62,7 @@ portfolio-personal/
 │   └── ana_gomez.jpg
 └── documents/          # Archivos descargables
     └── CV_Genérico.pdf
+```
 
 3. **Ejecutar Localmente**:
   - Abre index.html directamente en tu navegador (Chrome, Firefox, etc.).
@@ -73,19 +75,19 @@ portfolio-personal/
   - **Vercel**: npm i -g vercel y vercel deploy (instala CLI si es necesario).
   - URL de ejemplo: https://portfolioivanmercado.netlify.app 
 
-##Proyectos Destacados
+## Proyectos Destacados
 - **Asistencia Nuevo Horizonte**: Plataforma web para gestión de asistencia en instituciones educativas (HTML, CSS, Python).
 - **UrbanFleet Manager**: Gestión de vehículos de transporte urbano con cálculos de consumo (Python).
 - **PowerLeague Tracker**: Administración de torneos eSports y puntajes de jugadores (Python).
 Ver más en mi Github.
 
-##Contribución
+## Contribución
 Este portfolio es personal, pero si encuentras errores o tienes sugerencias (ej. nuevas secciones o optimizaciones), ¡házmelo saber! Abre un issue en el repositorio o contáctame directamente.
 
-##Licencia
-Este proyecto está bajo la Licencia MIT. Siéntete libre de usarlo como inspiración o forkearlo para tus propios portfolios. © 2024 Iván Mercado. Todos los derechos reservados para el contenido original.
+## Licencia
+Este proyecto está bajo la Licencia MIT. Siéntete libre de usarlo como inspiración o forkearlo para tus propios portfolios. © 2025 Iván Mercado. Todos los derechos reservados para el contenido original.
 
-##Contacto
+## Contacto
 - **Email**: ivanmercado212@gmail.com
 - **LinkedIn**: linkedin.com/in/iván-mercado
 - **GitHub**: github.com/IvanMercado1
